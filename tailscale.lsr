@@ -1,0 +1,7 @@
+DOMAIN-SUFFIX,tail2c8eb3.ts.net,Tailscale
+IP-CIDR,100.64.0.0/10,Tailscale,no-resolve
+IP-CIDR,192.168.2.33/32,Tailscale,no-resolve
+IP-CIDR,192.168.2.64/32,Tailscale,no-resolve
+IP-CIDR,192.168.2.66/32,Tailscale,no-resolve
+IP-CIDR,192.168.2.76/32,Tailscale,no-resolve
+DOMAIN-SUFFIX,tailscale.com,DIRECT
